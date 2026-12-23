@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12382b">
+<meta name="apple-mobile-web-app-title" content="狩猟帳">
+<title>狩猟帳</title>
+<link rel="icon" href="./icon-180.png">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1713);--ink:light-dark(#14211b,#eef3ef);--sub:light-dark(#4a5951,#aebcb4);--line:light-dark(#8a978f,#66776d);--field:light-dark(#eff3f0,#1b2721)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100dvh;background:var(--bg);color:var(--ink);font:17px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%}
+header{background:#12382b;color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px;font-size:22px;font-weight:700}
+main{max-width:34rem;margin:0 auto;padding:24px 16px calc(32px + env(safe-area-inset-bottom))}
+h1{font-size:22px;line-height:1.4;margin:0 0 8px}p{margin:0 0 16px}ol{margin:0 0 16px;padding-left:1.5em}li{margin:0 0 10px}.sub{color:var(--sub)}
+summary{min-height:48px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+label{display:block;font-weight:700;margin-bottom:6px}
+input,button{font:inherit;width:100%;min-height:54px;border-radius:10px}
+input{border:1px solid var(--line);background:var(--field);color:inherit;padding:0 14px;font-size:20px}
+button{border:0;background:#ff6a13;color:#14211b;font-weight:700;margin-top:14px;cursor:pointer}button:disabled{opacity:.6}
+:focus-visible{outline:3px solid #ff6a13;outline-offset:2px}#say{margin:14px 0 0;min-height:3.2em}
+</style>
+</head>
+<body>
+<header>狩猟帳（試用版）</header>
+<main>
+<section id="add" hidden><h1>先に、ホーム画面に追加してください</h1>
+<ol><li>Safariの共有ボタン（四角から上向きの矢印）を押します。見えないときは、アドレスの横のメニューボタンを押し、「共有」を選びます。</li><li>下へ進んで「ホーム画面に追加」を選びます。「Webアプリとして開く」をオンにして、「追加」を押します。</li><li>ホーム画面にできた「狩猟帳」を開き、そこで合言葉を入れます。</li></ol>
+<p class="sub">Safariで入れた記録は、ホーム画面の狩猟帳には入らないことがあります。</p></section>
+<details id="here"><summary>追加せず、このまま開く</summary>
+<form><label for="words">合言葉</label><input id="words" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><button id="go">開く</button><p id="say" role="status"></p></form></details>
+<noscript><p>JavaScriptをオンにして開いてください。</p></noscript>
+</main>
+<script src="./gate-167add8f97d9.js"></script>
+</body>
+</html>
