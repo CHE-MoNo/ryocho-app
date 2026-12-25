@@ -1,6 +1,6 @@
 {
 // 合言葉の画面（gate.js）と sw.js の両方に、組み立てのときに書き込む共通の部分
-const V = {"name":"ryocho-ecf41bc59682","data":"./data-ecf41bc59682.bin","salt":"9d1c4b7ae0f2563881b6c93fd47e0a25","iter":600000}; // name 版の名前、data 暗号にした中身、salt と iter 鍵の作り方
+const V = {"name":"ryocho-2449dbcbe369","data":"./data-2449dbcbe369.bin","salt":"9d1c4b7ae0f2563881b6c93fd47e0a25","iter":600000}; // name 版の名前、data 暗号にした中身、salt と iter 鍵の作り方
 const KEY = "ryocho-key", unhex = s => Uint8Array.from(s.match(/../g), h => parseInt(h, 16));
 // 打ちまちがいになりにくいよう、全角、大文字、空白、横線の違いは気にしない
 const makeKey = async words => crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: unhex(V.salt), iterations: V.iter }, await crypto.subtle.importKey("raw", new TextEncoder().encode(words.normalize("NFKC").toLowerCase().replace(/[^a-z0-9]/g, "")), "PBKDF2", false, ["deriveBits"]), 256);
